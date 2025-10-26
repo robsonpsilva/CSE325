@@ -1,0 +1,14 @@
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/bin/Debug/net8.0/CSE325
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/bin/Debug/net8.0/CSE325.deps.json
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/bin/Debug/net8.0/CSE325.runtimeconfig.json
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/bin/Debug/net8.0/CSE325.dll
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/bin/Debug/net8.0/CSE325.pdb
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/obj/Debug/net8.0/CSE325.GeneratedMSBuildEditorConfig.editorconfig
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/obj/Debug/net8.0/CSE325.AssemblyInfoInputs.cache
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/obj/Debug/net8.0/CSE325.AssemblyInfo.cs
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/obj/Debug/net8.0/CSE325.csproj.CoreCompileInputs.cache
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/obj/Debug/net8.0/CSE325.dll
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/obj/Debug/net8.0/refint/CSE325.dll
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/obj/Debug/net8.0/CSE325.pdb
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/obj/Debug/net8.0/CSE325.genruntimeconfig.cache
+/Users/robsonpaulodasilva/Library/CloudStorage/GoogleDrive-robson_p_s@yahoo.com.br/Meu Drive/Estudo/BYU/CSE325/obj/Debug/net8.0/ref/CSE325.dll
